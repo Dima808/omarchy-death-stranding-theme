@@ -22,6 +22,7 @@ omarchy theme install https://github.com/Dima808/omarchy-death-stranding-theme
 | `shell.toml` | бар, меню, лаунчер, уведомления, экран блокировки |
 | `icons.theme` | набор иконок (`breeze-dark`) |
 | `backgrounds/` | 4 фона 1920×1200: Network, Weather Front, Strand, Scanner |
+| `hyprland.lua` | анимации и вращающаяся рамка (включаются вручную, см. ниже) |
 | `preview.png` | превью |
 
 ### Палитра
@@ -36,23 +37,15 @@ omarchy theme install https://github.com/Dima808/omarchy-death-stranding-theme
 
 ## Анимированная «нить» (по желанию)
 
-В теме, установленной из git, Omarchy из соображений безопасности не выполняет Lua-файлы, поэтому анимации окон и вращающаяся золото-голубая рамка лежат отдельно, в [`extras/hyprland.lua`](extras/hyprland.lua). Включить их можно вручную:
+Анимации окон и вращающаяся золото-голубая рамка лежат в `hyprland.lua`. Omarchy из соображений безопасности не выполняет Lua из тем, установленных через git, поэтому их включают вручную:
 
 ```bash
-cp ~/.config/omarchy/themes/death-stranding/extras/hyprland.lua ~/.config/hypr/death_stranding.lua
+cp ~/.config/omarchy/themes/death-stranding/hyprland.lua ~/.config/hypr/death_stranding.lua
 echo 'require("hypr.death_stranding")' >> ~/.config/hypr/hyprland.lua
 hyprctl reload
 ```
 
-Эти настройки останутся и после смены темы. Чтобы их убрать, удалите строку `require("hypr.death_stranding")` из `~/.config/hypr/hyprland.lua`.
-
-## Фоны
-
-Все фоны сгенерированы скриптом [`tools/generate-backgrounds.py`](tools/generate-backgrounds.py) (Python, numpy, matplotlib). Можно перегенерировать их под своё разрешение:
-
-```bash
-python3 tools/generate-backgrounds.py ./backgrounds
-```
+Чтобы выключить, удалите строку `require("hypr.death_stranding")` из `~/.config/hypr/hyprland.lua`.
 
 ## Дисклеймер
 
