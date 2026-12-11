@@ -4,6 +4,8 @@
 
 ![Превью](preview.png)
 
+*На превью также видны мои виджеты рабочего стола. Они не входят в тему.*
+
 ## Установка
 
 ```bash
@@ -51,10 +53,6 @@ hyprctl reload
 ```bash
 python3 tools/generate-backgrounds.py ./backgrounds
 ```
-
-## Виджеты со скриншота
-
-HUD-виджеты рабочего стола, бар и остальные настройки со скриншота не входят в тему. Они лежат в отдельном репозитории с моими дотфайлами: [Dima808/omarchy-dotfiles](https://github.com/Dima808/omarchy-dotfiles).
 
 ## Дисклеймер
 
