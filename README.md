@@ -18,8 +18,9 @@ omarchy theme install https://github.com/Dima808/omarchy-death-stranding-theme
 
 | Файл | Что делает |
 |---|---|
-| `colors.toml` | палитра; из неё Omarchy сам собирает цвета терминалов, btop, Neovim, VS Code, Chromium и других программ |
+| `colors.toml` | палитра; из неё Omarchy сам собирает цвета терминалов, Neovim, VS Code, Chromium и других программ |
 | `shell.toml` | бар, меню, лаунчер, уведомления, экран блокировки |
+| `btop.theme` | своя тема для btop: золото и голубой сканер вместо автоматической |
 | `icons.theme` | набор иконок (`breeze-dark`) |
 | `backgrounds/` | 4 фона 1920×1200: Network, Weather Front, Strand, Scanner |
 | `hyprland.lua` | анимации и вращающаяся рамка (включаются вручную, см. ниже) |

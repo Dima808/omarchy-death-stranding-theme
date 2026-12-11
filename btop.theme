@@ -1,0 +1,105 @@
+# Death Stranding (Chiral) for btop
+# Gold chiral strand + blue scanner signal on near-black.
+# Gradients run "calm → strained": scanner cyan → chiral gold → timefall red.
+
+# Main background, empty for terminal default (keeps terminal opacity/blur)
+theme[main_bg]=""
+
+# Main text color
+theme[main_fg]="#e4e6e3"
+
+# Title color for boxes
+theme[title]="#f2a83b"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#7fd8f2"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#3b2a12"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#ffd88a"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#6a747a"
+
+# Color of text appearing on top of graphs, i.e uptime and current network graph scaling
+theme[graph_text]="#b4b9b8"
+
+# Background color of the percentage meters
+theme[meter_bg]="#161a1d"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#7fd8f2"
+
+# Process box banners (paused / following) and the followed process
+theme[proc_pause_bg]="#e2483d"
+theme[proc_follow_bg]="#4ea6d8"
+theme[proc_banner_bg]="#3b2a12"
+theme[proc_banner_fg]="#f7f8f5"
+theme[followed_bg]="#4ea6d8"
+theme[followed_fg]="#0b0d0f"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#8f6d3d"
+theme[mem_box]="#4ea6d8"
+theme[net_box]="#4ea6d8"
+theme[proc_box]="#8f6d3d"
+
+# Box divider line and small boxes line color
+theme[div_line]="#252b30"
+
+# Temperature graph colors (scanner cyan -> gold -> timefall red)
+theme[temp_start]="#7fd8f2"
+theme[temp_mid]="#f2a83b"
+theme[temp_end]="#e2483d"
+
+# CPU graph colors
+theme[cpu_start]="#7fd8f2"
+theme[cpu_mid]="#f2a83b"
+theme[cpu_end]="#ff6b5e"
+
+# Mem/Disk free meter
+theme[free_start]="#6a747a"
+theme[free_mid]="#4ea6d8"
+theme[free_end]="#7fd8f2"
+
+# Mem/Disk cached meter
+theme[cached_start]="#8f6d3d"
+theme[cached_mid]="#f2a83b"
+theme[cached_end]="#f2c46a"
+
+# Mem/Disk available meter
+theme[available_start]="#4ea6d8"
+theme[available_mid]="#7fd8f2"
+theme[available_end]="#a6e9ff"
+
+# Mem/Disk used meter
+theme[used_start]="#f2c46a"
+theme[used_mid]="#f2a83b"
+theme[used_end]="#e2483d"
+
+# Download graph colors (scanner blue)
+theme[download_start]="#4ea6d8"
+theme[download_mid]="#7fd8f2"
+theme[download_end]="#a6e9ff"
+
+# Upload graph colors (chiral gold)
+theme[upload_start]="#8f6d3d"
+theme[upload_mid]="#f2a83b"
+theme[upload_end]="#ffd88a"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#7fd8f2"
+theme[process_mid]="#f2a83b"
+theme[process_end]="#e2483d"
+
+# Graph gradient colors (spectrum shades from background to foreground)
+theme[gradient_color_0]="#0b0d0f"
+theme[gradient_color_1]="#161a1d"
+theme[gradient_color_2]="#3b2a12"
+theme[gradient_color_3]="#6a747a"
+theme[gradient_color_4]="#b4b9b8"
+theme[gradient_color_5]="#e4e6e3"
+theme[gradient_color_6]="#eef0ec"
+theme[gradient_color_7]="#f7f8f5"
